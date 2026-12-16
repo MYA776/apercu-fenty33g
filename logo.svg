@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 112" role="img" aria-label="Bogossité Style Hair">
+  <circle cx="40" cy="56" r="33" fill="#A60D25" stroke="#F2C919" stroke-width="2.5"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round">
+    <circle cx="28" cy="70" r="7"/>
+    <circle cx="44" cy="74" r="7"/>
+    <path d="M33 64 L56 36"/>
+    <path d="M40 67 L30 34"/>
+  </g>
+  <path d="M60 30 l2 5 5 0.4 -4 3.2 1.4 5 -4.4 -2.8 -4.4 2.8 1.4 -5 -4 -3.2 5 -0.4z" fill="#F2C919"/>
+  <text x="186" y="54" text-anchor="middle" font-family="Impact,'Arial Black',sans-serif" font-size="40" textLength="200" lengthAdjust="spacingAndGlyphs" fill="#FFFFFF">BOGOSSITÉ</text>
+  <text x="186" y="84" text-anchor="middle" font-family="Impact,'Arial Black',sans-serif" font-size="26" letter-spacing="4" textLength="170" lengthAdjust="spacingAndGlyphs" fill="#F2C919">STYLE HAIR</text>
+  <text x="186" y="104" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="10" letter-spacing="2.5" fill="#FFFFFF">TRESSES · LOCKS · EXTENSIONS</text>
+</svg>
